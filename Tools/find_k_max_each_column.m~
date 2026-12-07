@@ -1,0 +1,13 @@
+function [idx1, idx2] = find_k_max_each_column(M, k)
+    
+
+    idx1 = [];
+    idx2 = [];
+    for i = 1:size(M,2)
+        [~,tid1] = find_k_max(M(:,i), k);
+        M(tid1,i) = -inf;
+        idx1 = [idx1; tid1];
+        idx2 = [idx2; ones(1,size(tid1,2))*i];
+    end
+
+end
