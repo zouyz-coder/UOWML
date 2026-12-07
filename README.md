@@ -8,8 +8,8 @@ streams
 # Main contributions
 1. To tackle the challenging classification task in the drifting and imbalanced multi-label data stream with weak labels, we propose an Unified Online Weak Multi-label Learning framework (UOWML) integrating online model updating and data buffer updating, while the former establishes the model robustness to weak labels and concept drift, and the latter considers class imbalance to further boost the model performance.
 2. For the objective function with respect to online model, manifold regularization is used to train robust model by instances with weak labels, while the second-order regularization is incorporated to preserve the label ranking information induced from the past instances while updating model based on the new concept, thus enhancing the capability of the online model in maintaining stable performance with concept drift.
-3. By adding the 𝐿2-norm regularization term into the objective function, regularized dual-averaging method is utilized to realize effective sequential model updating with the model gradient derived in detail.
+3. By adding the $L_2$𝐿2-norm regularization term into the objective function, regularized dual-averaging method is utilized to realize effective sequential model updating with the model gradient derived in detail.
 4. With respect to the graph used in manifold regularization, a spaceefficient and effective algorithm is proposed to update the supervised data buffer online, which stores as many as latest instances and simultaneously maintains a fixed ratio of positive instances to negative instances for each class label to consider class imbalance.
  
 # Reference
-  Zou Y, Hu X, Li P, et al. Online multi-label classification under noisy and changing label distribution[J]. Pattern Recognition, 2025: 112892.
+  Zou Y, Hu X, Li P, et al. Unified online weak multi-Label learning in drifting and imbalanced data streams[J]. Knowledge-Based Systems, 2026: 115604.
